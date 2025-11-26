@@ -1,0 +1,11 @@
+# Install GitHub CLI (if not already installed)
+brew install gh
+
+# Login to GitHub
+gh auth login
+
+# Create repo and push in one command
+gh repo create afterlok-legal --public --source=/Users/newuser/.gemini/antigravity/scratch/afterlok-legal --remote=origin --push
+
+# Enable GitHub Pages
+gh repo edit --enable-pages --pages-branch main
